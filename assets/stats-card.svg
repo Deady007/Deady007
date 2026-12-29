@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="195" viewBox="0 0 440 195" role="img" aria-label="GitHub Activity Metrics">
+  <rect width="440" height="195" rx="4" fill="#181816"/>
+  <rect x="1" y="1" width="438" height="193" rx="3" fill="none" stroke="#363631" stroke-width="1.2"/>
+  <text x="20" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="700" fill="#93c5fd">DEADY007 // SNAPSHOT</text>
+  <line x1="20" y1="42" x2="420" y2="42" stroke="#363631" stroke-width="1"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">
+    <text x="22" y="68" fill="#a6a49b">12-Month Contributions</text>
+    <text x="418" y="68" text-anchor="end" font-weight="700" fill="#f3f2ee">276</text>
+
+    <text x="22" y="96" fill="#a6a49b">Total Commits (Public + Private)</text>
+    <text x="418" y="96" text-anchor="end" font-weight="700" fill="#6ee7b7">251</text>
+
+    <text x="22" y="124" fill="#a6a49b">Owned Repositories (4 Public)</text>
+    <text x="418" y="124" text-anchor="end" font-weight="700" fill="#f3f2ee">37</text>
+
+    <text x="22" y="152" fill="#a6a49b">Pull Requests Merged / Opened</text>
+    <text x="418" y="152" text-anchor="end" font-weight="700" fill="#f3f2ee">2</text>
+
+    <text x="22" y="178" fill="#a6a49b">Stars Earned</text>
+    <text x="418" y="178" text-anchor="end" font-weight="700" fill="#fcd34d">1</text>
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="164" viewBox="0 0 900 164" role="img" aria-label="Viral Parmar - Product Owner, Business Analyst and Systems Builder">
+  <rect width="900" height="164" rx="4" fill="#181816"/>
+  <rect x="1" y="1" width="898" height="162" rx="3" fill="none" stroke="#363631" stroke-width="1.5"/>
+  <path d="M 12 28 V 12 H 28 M 872 12 H 888 V 28 M 12 136 V 152 H 28 M 872 152 H 888 V 136" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <rect x="34" y="34" width="6" height="96" fill="#2563eb"/>
+  <rect x="54" y="36" width="52" height="52" rx="4" fill="#20201d" stroke="#52524a" stroke-width="1.2"/>
+  <text x="80" y="69" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" font-weight="700" fill="#f3f2ee">VP</text>
+  <rect x="94" y="36" width="12" height="12" fill="#dc2626"/>
+  <text x="122" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="28" font-weight="700" letter-spacing="1.5" fill="#f3f2ee">VIRAL PARMAR</text>
+  <text x="122" y="88" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" fill="#93c5fd">Product Owner &amp; Business Analyst @ Fiscal Ox  &#8226;  AI MCP Workflows  &#8226;  QA &amp; Security</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">
+    <rect x="54" y="106" width="184" height="26" rx="3" fill="#1e2d4f" stroke="#2563eb"/>
+    <text x="146" y="123" text-anchor="middle" fill="#93c5fd">PHARMA ERP &amp; ISO 17025</text>
+    <rect x="248" y="106" width="152" height="26" rx="3" fill="#20201d" stroke="#363631"/>
+    <text x="324" y="123" text-anchor="middle" fill="#f3f2ee">CHROME MV3 &amp; PWA</text>
+    <rect x="410" y="106" width="146" height="26" rx="3" fill="#133123" stroke="#166534"/>
+    <text x="483" y="123" text-anchor="middle" fill="#6ee7b7">LINUX &amp; HOMELAB</text>
+    <rect x="566" y="106" width="152" height="26" rx="3" fill="#3b1818" stroke="#b91c1c"/>
+    <text x="642" y="123" text-anchor="middle" fill="#fca5a5">RBAC &amp; AUDIT QA</text>
+  </g>
+</svg>
